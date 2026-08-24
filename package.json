@@ -1,0 +1,25 @@
+{
+  "name": "kali-red-dark",
+  "displayName": "Kali Red Dark",
+  "description": "Kali Red Dark theme for Visual Studio Code",
+  "version": "1.0.0",
+  "publisher": "karmnet",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kali Red Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kali-color-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.9.2"
+  }
+}
